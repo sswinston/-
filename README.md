@@ -1,6 +1,6 @@
 # 陋室主人 · 收藏资料下载
 
-[全部发布文件](https://github.com/sswinston/-/releases/tag/albums-v1) · [新增成品](https://github.com/sswinston/-/tree/main/deliveries)
+[全部发布文件](https://github.com/sswinston/-/releases/tag/albums-v1) · [手机目录](https://github.com/sswinston/-/releases/download/albums-v1/Albums-cfc5dee1ed1f69b6.html) · [相册网站备份](https://github.com/sswinston/-/releases/download/albums-v1/LoushiGallery-5c3141145356739f.zip)
 
 ## 邮册与专题资料
 
