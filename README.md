@@ -1,6 +1,6 @@
 # 陋室主人 · 收藏资料下载
 
-[全部发布文件](https://github.com/sswinston/-/releases/tag/albums-v1) · [手机目录](https://github.com/sswinston/-/releases/download/albums-v1/Albums-cfc5dee1ed1f69b6.html) · [相册网站备份](https://github.com/sswinston/-/releases/download/albums-v1/LoushiGallery-5c3141145356739f.zip)
+[全部发布文件](https://github.com/sswinston/-/releases/tag/albums-v1) · [手机目录](https://github.com/sswinston/-/releases/download/albums-v1/Albums-6a1b71ac39663991.html) · [相册网站备份](https://github.com/sswinston/-/releases/download/albums-v1/LoushiGallery-5c3141145356739f.zip)
 
 ## 邮册与专题资料
 
@@ -159,61 +159,3 @@
 | 0753-0768 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V16-0753-0768.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V16-0753-0768.zip) |
 | 0769-0784 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V16-0769-0784.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V16-0769-0784.zip) |
 | 0785-0800 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V16-0785-0800.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V16-0785-0800.zip) |
-
-## 每册 20 页
-
-| 原页码 | 合订册 | 图片包 |
-|---|---|---|
-| 0001-0020 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0001-0020.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0001-0020.zip) |
-| 0021-0040 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0021-0040.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0021-0040.zip) |
-| 0041-0060 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0041-0060.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0041-0060.zip) |
-| 0061-0080 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0061-0080.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0061-0080.zip) |
-| 0081-0100 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0081-0100.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0081-0100.zip) |
-| 0101-0120 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0101-0120.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0101-0120.zip) |
-| 0121-0140 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0121-0140.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0121-0140.zip) |
-| 0141-0160 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0141-0160.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0141-0160.zip) |
-| 0161-0180 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0161-0180.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0161-0180.zip) |
-| 0181-0200 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0181-0200.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0181-0200.zip) |
-| 0201-0220 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0201-0220.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0201-0220.zip) |
-| 0221-0240 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0221-0240.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0221-0240.zip) |
-| 0241-0260 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0241-0260.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0241-0260.zip) |
-| 0261-0280 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0261-0280.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0261-0280.zip) |
-| 0281-0300 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0281-0300.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0281-0300.zip) |
-| 0301-0320 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0301-0320.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0301-0320.zip) |
-| 0321-0340 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0321-0340.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0321-0340.zip) |
-| 0341-0360 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0341-0360.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0341-0360.zip) |
-| 0361-0380 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0361-0380.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0361-0380.zip) |
-| 0381-0400 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0381-0400.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0381-0400.zip) |
-| 0401-0420 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0401-0420.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0401-0420.zip) |
-| 0421-0440 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0421-0440.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0421-0440.zip) |
-| 0441-0460 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0441-0460.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0441-0460.zip) |
-| 0461-0480 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0461-0480.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0461-0480.zip) |
-| 0481-0500 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0481-0500.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0481-0500.zip) |
-| 0501-0520 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0501-0520.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0501-0520.zip) |
-| 0521-0540 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0521-0540.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0521-0540.zip) |
-| 0541-0560 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0541-0560.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0541-0560.zip) |
-| 0561-0580 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0561-0580.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0561-0580.zip) |
-| 0581-0600 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0581-0600.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0581-0600.zip) |
-| 0601-0620 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0601-0620.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0601-0620.zip) |
-| 0621-0640 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0621-0640.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0621-0640.zip) |
-| 0641-0660 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0641-0660.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0641-0660.zip) |
-| 0661-0680 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0661-0680.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0661-0680.zip) |
-| 0681-0700 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0681-0700.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0681-0700.zip) |
-| 0701-0720 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0701-0720.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0701-0720.zip) |
-| 0721-0740 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0721-0740.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0721-0740.zip) |
-| 0741-0760 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0741-0760.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0741-0760.zip) |
-| 0761-0780 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0761-0780.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0761-0780.zip) |
-| 0781-0800 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V20-0781-0800.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V20-0781-0800.zip) |
-
-## 每册 100 页
-
-| 原页码 | 合订册 | 图片包 |
-|---|---|---|
-| 0001-0100 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0001-0100.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0001-0100.zip) |
-| 0101-0200 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0101-0200.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0101-0200.zip) |
-| 0201-0300 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0201-0300.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0201-0300.zip) |
-| 0301-0400 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0301-0400.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0301-0400.zip) |
-| 0401-0500 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0401-0500.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0401-0500.zip) |
-| 0501-0600 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0501-0600.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0501-0600.zip) |
-| 0601-0700 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0601-0700.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0601-0700.zip) |
-| 0701-0800 | [PDF](https://github.com/sswinston/-/releases/download/albums-v1/V100-0701-0800.pdf) | [ZIP](https://github.com/sswinston/-/releases/download/albums-v1/V100-0701-0800.zip) |
