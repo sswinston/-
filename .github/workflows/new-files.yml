@@ -1,0 +1,22 @@
+name: Publish new files
+on:
+  push:
+    branches: [main]
+    paths: ['deliveries/*/manifest.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-files
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: deliveries
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 publish_new.py

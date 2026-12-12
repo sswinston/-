@@ -12,4 +12,4 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          find albums -type f -print0 | xargs -0 -n 10 gh release upload albums-v1 --clobber
+          python3 publish.py
