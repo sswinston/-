@@ -108,7 +108,7 @@
 
 页，合订为标准A4纵向PDF，共10页。
 
-**[下载《美洲的桥》第13～22页A4合订册（PDF，10页）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_A4_Review.pdf)**
+**[下载《美洲的桥》第13～22页A4合订册（PDF）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_A4_Review.pdf)**
 
 [查看10页总览图](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_A4_Review_Preview.jpg)
 
@@ -136,7 +136,7 @@
 
 已按你提供的后期总览图，重新恢复《美洲的桥》第13～22页，并合订为标准A4 PDF。
 
-**[下载第13～22页A4合订册（PDF，10页）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_A4.pdf)**
+**[下载《美洲的桥》第13～22页A4合订册（PDF，10页）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_A4.pdf)**
 
 [查看恢复后的10页总览图](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_Preview.jpg)
 
@@ -198,3 +198,4 @@
 - 打印：选择100%实际大小
 
 另外，第24页萨拉戈萨的后期修订版PDF也已找到，尚未并入这本合订册。
+
