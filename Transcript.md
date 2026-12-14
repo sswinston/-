@@ -136,7 +136,7 @@
 
 已按你提供的后期总览图，重新恢复《美洲的桥》第13～22页，并合订为标准A4 PDF。
 
-**[下载《美洲的桥》第13～22页A4合订册（PDF，10页）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_A4.pdf)**
+**[下载第13～22页A4合订册（PDF，10页）](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_A4.pdf)**
 
 [查看恢复后的10页总览图](sandbox:/mnt/data/Bridges_of_the_Americas_13-22_Reference_Restored_Preview.jpg)
 
