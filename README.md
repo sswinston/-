@@ -20,6 +20,7 @@
 - [前 20 页独立版 · PDF](https://github.com/sswinston/-/releases/download/albums-v1/First20.pdf)  11.46 MB
 - [前 20 页独立版图包 · ZIP](https://github.com/sswinston/-/releases/download/albums-v1/First20.zip)  29.08 MB
 
+- [方寸载圣言 电子邮册 · A4 定稿 · PDF](https://github.com/sswinston/-/releases/download/albums-v1/%E6%96%B9%E5%AF%B8%E8%BD%BD%E5%9C%A3%E8%A8%80%20%E7%94%B5%E5%AD%90%E9%82%AE%E5%86%8C_A4.pdf)  4.98 MB
 ## 每册 10 页
 
 | 原页码 | 合订册 | 图片包 |
