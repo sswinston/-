@@ -37,10 +37,12 @@
 | [方寸载圣言 电子邮册.html](方寸载圣言/方寸载圣言%20电子邮册.html) | 4.3 MB |
 | [方寸载圣言 电子邮册_A4_预览.jpg](方寸载圣言/方寸载圣言%20电子邮册_A4_预览.jpg) | 0.1 MB |
 
-## 欧洲的桥（60 个文件）
+## 欧洲的桥（62 个文件）
 
 | 文件 | 大小 |
 |---|---:|
+| [Europe-82-91-Final-A4.pdf](欧洲的桥/Europe-82-91-Final-A4.pdf) | 9.0 MB |
+| [Europe-82-91-Final-A4-300dpi.zip](欧洲的桥/Europe-82-91-Final-A4-300dpi.zip) | 10.0 MB |
 | [Europe-70-80-Final-A4-300dpi.zip](欧洲的桥/Europe-70-80-Final-A4-300dpi.zip) | 18.5 MB |
 | [Europe-70-80-Final-A4.pdf](欧洲的桥/Europe-70-80-Final-A4.pdf) | 14.8 MB |
 | [Europe-90-100-Final-A4.pdf](欧洲的桥/Europe-90-100-Final-A4.pdf) | 13.1 MB |
