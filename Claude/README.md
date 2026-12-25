@@ -173,3 +173,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Barbados-Marine-Life-1985-Final-A4.pdf](巴巴多斯海洋生物1985/Barbados-Marine-Life-1985-Final-A4.pdf) | 25.3 MB |
+
+## 巴巴多斯野生植物（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Barbados-Wild-Plants-1989-1992-Final-A4.pdf](巴巴多斯野生植物/Barbados-Wild-Plants-1989-1992-Final-A4.pdf) | 24.7 MB |
