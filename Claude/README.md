@@ -191,3 +191,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Barbados-Local-Fruits-2011-Final-A4.pdf](巴巴多斯本地水果/Barbados-Local-Fruits-2011-Final-A4.pdf) | 22.0 MB |
+
+## 巴巴多斯地方风光（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Barbados-Local-Scenes-1970-1974-Final-A4.pdf](巴巴多斯地方风光/Barbados-Local-Scenes-1970-1974-Final-A4.pdf) | 27.5 MB |
