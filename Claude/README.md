@@ -209,3 +209,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Mauritius-Birds-1965-1968-Final-A4.pdf](毛里求斯鸟类/Mauritius-Birds-1965-1968-Final-A4.pdf) | 23.5 MB |
+
+## 毛里求斯鸟类加盖（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Mauritius-Birds-Self-Government-1967-Final-A4.pdf](毛里求斯鸟类加盖/Mauritius-Birds-Self-Government-1967-Final-A4.pdf) | 14.4 MB |
