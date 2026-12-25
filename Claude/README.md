@@ -203,3 +203,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Barbados-Island-Views-2000-Final-A4.pdf](巴巴多斯海岛风光/Barbados-Island-Views-2000-Final-A4.pdf) | 20.0 MB |
+
+## 毛里求斯鸟类（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Mauritius-Birds-1965-1968-Final-A4.pdf](毛里求斯鸟类/Mauritius-Birds-1965-1968-Final-A4.pdf) | 23.5 MB |
