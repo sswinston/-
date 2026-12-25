@@ -185,3 +185,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Barbados-Flowering-Trees-2005-Final-A4.pdf](巴巴多斯开花树木/Barbados-Flowering-Trees-2005-Final-A4.pdf) | 18.6 MB |
+
+## 巴巴多斯本地水果（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Barbados-Local-Fruits-2011-Final-A4.pdf](巴巴多斯本地水果/Barbados-Local-Fruits-2011-Final-A4.pdf) | 22.0 MB |
