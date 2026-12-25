@@ -215,3 +215,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Mauritius-Birds-Self-Government-1967-Final-A4.pdf](毛里求斯鸟类加盖/Mauritius-Birds-Self-Government-1967-Final-A4.pdf) | 14.4 MB |
+
+## 毛里求斯历史（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Mauritius-History-1978-Final-A4.pdf](毛里求斯历史/Mauritius-History-1978-Final-A4.pdf) | 23.6 MB |
