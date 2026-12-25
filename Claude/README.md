@@ -143,3 +143,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [San-Marino-Butterflies-1993-Final-A4.pdf](圣马力诺蝴蝶/San-Marino-Butterflies-1993-Final-A4.pdf) | 16.8 MB |
+
+## 巴巴多斯鸟类（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Barbados-Birds-1979-1982-Final-A4.pdf](巴巴多斯鸟类/Barbados-Birds-1979-1982-Final-A4.pdf) | 26.8 MB |
