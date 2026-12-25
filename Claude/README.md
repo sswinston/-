@@ -233,3 +233,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Mauritius-Local-Scenes-1953-Final-A4.pdf](毛里求斯地方风光1953/Mauritius-Local-Scenes-1953-Final-A4.pdf) | 20.2 MB |
+
+## 毛里求斯自然环境（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Mauritius-Environment-1989-1997-Final-A4.pdf](毛里求斯自然环境/Mauritius-Environment-1989-1997-Final-A4.pdf) | 26.6 MB |
