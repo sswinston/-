@@ -221,3 +221,9 @@
 | 文件 | 大小 |
 |---|---:|
 | [Mauritius-History-1978-Final-A4.pdf](毛里求斯历史/Mauritius-History-1978-Final-A4.pdf) | 23.6 MB |
+
+## 毛里求斯地方风光1950（1 个文件）
+
+| 文件 | 大小 |
+|---|---:|
+| [Mauritius-Local-Scenes-1950-Final-A4.pdf](毛里求斯地方风光1950/Mauritius-Local-Scenes-1950-Final-A4.pdf) | 14.3 MB |
